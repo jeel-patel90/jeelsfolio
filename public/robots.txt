@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeelsfolio.vercel.app/sitemap.xml
