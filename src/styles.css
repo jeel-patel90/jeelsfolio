@@ -502,3 +502,25 @@ h3 a {
     transition: none;
   }
 }
+
+@media (max-width: 480px) {
+  .bar nav a,
+  .bar nav .me,
+  .bar nav a[aria-current] {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+
+  .bar nav {
+    gap: 1px;
+    padding: 5px;
+  }
+
+  .long {
+    display: none;
+  }
+
+  .short {
+    display: inline;
+  }
+}
